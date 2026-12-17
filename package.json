@@ -15,7 +15,7 @@
     "test:live": "node --env-file=.env test/live/voltkit.live.js"
   },
   "dependencies": {
-    "@voltkit-rtc/server": "^0.4.11",
+    "@voltkit-rtc/server": "^0.4.12",
     "compression": "^1.8.2",
     "express": "^5.3.0",
     "express-rate-limit": "^8.7.3",

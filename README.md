@@ -122,7 +122,7 @@ test/               Tests, and FakeRtc
 
 ## Tested with
 
-`@voltkit-rtc/server` 0.4.11, Node 26 (the Docker image uses Node 24), Express 5, Mongoose 9, MongoDB Atlas. The room and 1v1 flows have also run against real VoltKit rooms, with
+`@voltkit-rtc/server` 0.4.12, Node 26 (the Docker image uses Node 24), Express 5, Mongoose 9, MongoDB Atlas. The room and 1v1 flows have also run against real VoltKit rooms, with
 real audio and video, through a deployed copy of this backend.
 
 ## Licence
